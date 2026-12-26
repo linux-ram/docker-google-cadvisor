@@ -91,7 +91,7 @@ Under **Memory**, **Total Usage** shows the memory used by `ubuntu1`.
 
 Memory usage of `ubuntu1`.
 
-On hosts that use cgroup v2, the **Usage per Core** chart is empty. Use **Total Usage** instead.
+On hosts that use cgroup v2, read CPU use from **Total Usage**.
 
 ```bash
 docker stop ubuntu1
