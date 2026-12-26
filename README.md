@@ -69,9 +69,27 @@ docker run -d --cpuset-cpus=0 \
   if=/dev/zero of=/dev/null
 ```
 
-Open **Docker Containers** and select `ubuntu1`. Under **CPU**, **Total Usage** stays near 1 core.
+Open **Docker Containers** to see the running containers, then select `ubuntu1`.
+
+![Docker Containers page listing cadvisor and ubuntu1](cadvisor_containers.png)
+
+Docker Containers page listing `cadvisor` and `ubuntu1`.
+
+The `ubuntu1` page shows its isolation settings and resource limits.
+
+![Overview of ubuntu1 with its CPU and memory limits](cadvisor_overview.png)
+
+Overview of `ubuntu1` with its CPU and memory limits.
+
+Under **CPU**, **Total Usage** stays near 1 core.
 
 ![CPU total usage of ubuntu1, near 1 core](image1.png)
+
+Under **Memory**, **Total Usage** shows the memory used by `ubuntu1`.
+
+![Memory usage of ubuntu1](cadvisor_memory.png)
+
+Memory usage of `ubuntu1`.
 
 On hosts that use cgroup v2, the **Usage per Core** chart is empty. Use **Total Usage** instead.
 
